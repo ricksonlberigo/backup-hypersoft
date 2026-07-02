@@ -1,0 +1,36 @@
+<html>
+  <meta http-equiv="Content-Type" content="text/html;charset=UTF-8" />
+  <script>
+    function somar(a, b) {
+      return a + b
+    }
+
+    function subtracao(a, b) {
+      return a + b
+    }
+
+    function divisao(a, b) {
+      return a / b
+    }
+
+    function multiplicaco(a, b) {
+      return a * b
+    }
+
+    var n1 = Number(prompt('Número 1'))
+    var n2 = Number(prompt('Número 2'))
+    var operacao = prompt('Operação')
+    var resultado
+
+    if (operacao == '+') {
+      resultado = somar(n1, n2)
+    } else if (operacao == '-') {
+      resultado = subtracao(n1, n2)
+    } else if (operacao == '*') {
+      resultado = multiplicaco(n1, n2)
+    } else if (operacao == '/') {
+      resultado = divisao(n1, n2)
+    }
+    alert(resultado)
+  </script>
+</html>

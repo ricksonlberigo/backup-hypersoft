@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      var minhaIdade = 13
+      var idadeMinima = 18
+      var estaAcompanhado = false
+
+      if (minhaIdade >= idadeMinima) {
+        alert('Pode entrar!')
+      } else if (minhaIdade < idadeMinima && estaAcompanhado === true) {
+        alert('Pode entrar, pois está acompanhado')
+      } else {
+        alert('Não pode entrar, pois é menor de idade e não está acompanhado')
+      }
+    </script>
+  </body>
+</html>

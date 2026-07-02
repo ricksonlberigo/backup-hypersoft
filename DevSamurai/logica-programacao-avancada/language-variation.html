@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body></body>
+
+  <script>
+    var language = prompt('Por favor, digite o código do Idioma')
+    var variation = prompt('Por favor, digite a Variação')
+
+    if (language == 'pt' && (variation == 'pt' || variation == 'br')) {
+      alert('Olá')
+    } else if (language == 'en' && variation == 'en') {
+      alert('Hi')
+    } else if (language == 'en' && variation == 'gb') {
+      alert('Hello')
+    } else {
+      alert('Idioma e/ou variação não reconhecidos')
+    }
+  </script>
+</html>

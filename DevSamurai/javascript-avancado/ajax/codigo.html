@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>API Github</title>
+  </head>
+  <body>
+    <button onclick="loadData()">Recuperar Dados</button>
+    <br />
+    <br />
+
+    <script>
+      const loadData = () => {
+        const xhr = new XMLHttpRequest()
+
+        xhr.open('GET', 'https://api.github.com/users/ricksonlberigo')
+        xhr.send(null)
+        xhr.onreadystatechange = () => {
+          if (xhr.readyState === 4) {
+            const res = JSON.parse(xhr.responseText)
+
+            const name = res.name
+            const avatarUrl = res.avatar_url
+            const followers = res.followers
+            const bio = res.bio
+            const location = res.location
+            const company = res.company
+
+            const avatarEl = document.createElement('img')
+            avatarEl.setAttribute('width', '128')
+            avatarEl.setAttribute('src', avatarUrl)
+
+            const nameEl = document.createElement('h1')
+            nameEl.innerText = name
+
+            const bioEl = document.createElement('p')
+            bioEl.innerText = bio
+
+            const companyEl = document.createElement('p')
+            companyEl.innerText = company
+
+            const locationEl = document.createElement('p')
+            locationEl.innerText = location
+
+            document.body.appendChild(avatarEl)
+            document.body.appendChild(nameEl)
+            document.body.appendChild(bioEl)
+            document.body.appendChild(locationEl)
+            document.body.appendChild(companyEl)
+          }
+        }
+      }
+    </script>
+  </body>
+</html>

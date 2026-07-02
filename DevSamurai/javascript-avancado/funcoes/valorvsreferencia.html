@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Valor vs Referência</title>
+  </head>
+  <body>
+    <script>
+      console.log('Valor')
+      function mult(n) {
+        n *= n
+        return n
+      }
+
+      let numVal = 10
+      console.log(mult(numVal))
+      console.log(numVal)
+
+      console.log('Referência')
+
+      function mulObj(obj) {
+        obj.value *= obj.value
+        return obj
+      }
+      const numObj = { value: 10 }
+      console.log(mulObj(numObj))
+      console.log(numObj)
+    </script>
+  </body>
+</html>

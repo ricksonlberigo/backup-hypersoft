@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      function calcula(numero) {
+        let resultado = 1
+
+        for (let contador = 1; contador <= numero; contador++) {
+          resultado *= contador
+        }
+
+        return resultado
+      }
+
+      const numero = prompt()
+      const fatorial = calcula(numero)
+
+      alert('O fatorial de ' + numero + ' é: ' + fatorial)
+    </script>
+  </body>
+</html>

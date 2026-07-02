@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Objeto Arguments</title>
+  </head>
+  <body>
+    <script>
+      function sum() {
+        let res = 0
+
+        for (const number of arguments) {
+          res += number
+        }
+
+        return res
+      }
+
+      console.log(sum(10, 34, 8231, 431, 4721, 4312313))
+    </script>
+  </body>
+</html>

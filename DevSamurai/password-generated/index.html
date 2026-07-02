@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Password Generated</title>
+    <link rel="stylesheet" href="./assets/css/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@700&family=Inter:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <main>
+      <section class="hero">
+        <h1 class="title">Gerador de Senha</h1>
+        <p class="subtitle">
+          Utilize o nosso gerador online para criar uma senha forte e segura.
+        </p>
+      </section>
+
+      <section class="box">
+        <div class="password">
+          <div class="text">
+            <input
+              type="text"
+              name="password"
+              data-password="password"
+              readonly
+            />
+          </div>
+
+          <div class="actions">
+            <button data-password="copy">
+              <img src="./assets/img/copy.svg" width="42" />
+            </button>
+            <button data-password="renew">
+              <img src="./assets/img/refrash.svg" width="42" />
+            </button>
+          </div>
+        </div>
+
+        <div class="security-indicator">
+          <div
+            data-password="security-indicator-bar"
+            class="bar safe"
+            style="width: 90%"
+          ></div>
+        </div>
+      </section>
+
+      <section class="box customize">
+        <h3 class="title">Personalizar</h3>
+
+        <div class="actions">
+          <div class="password-length">
+            <p>Tamanho: <span data-password="password-length-text">16</span></p>
+            <input
+              type="range"
+              name="password-length"
+              data-password="password-length"
+              value="16"
+              min="4"
+              max="64"
+              class="slider"
+            />
+          </div>
+
+          <div class="config">
+            <label class="checkbox-container">
+              <span class="text">Maiúsculas</span>
+              <input type="checkbox" data-password="uppercase-check" checked />
+              <span class="checkmark"></span>
+            </label>
+
+            <label class="checkbox-container">
+              <span class="text">Símbolos</span>
+              <input type="checkbox" data-password="symbol-check" checked />
+              <span class="checkmark"></span>
+            </label>
+
+            <label class="checkbox-container">
+              <span class="text">Números</span>
+              <input type="checkbox" data-password="number-check" checked />
+              <span class="checkmark"></span>
+            </label>
+          </div>
+        </div>
+      </section>
+
+      <div class="submit">
+        <button data-password="copy-button">Copiar senha</button>
+      </div>
+    </main>
+    <script src="./assets/js/main.js"></script>
+  </body>
+</html>

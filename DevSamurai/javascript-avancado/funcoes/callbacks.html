@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Callbacks</title>
+  </head>
+  <body>
+    <script>
+      function mul(values, func) {
+        for (let i = 0; i < values.length; i++) {
+          // values[i] *= values[i]
+          values[i] = func(values[i])
+        }
+
+        return values
+      }
+
+      const values = [1, 2, 3, 4, 21, 89]
+      const func = n => (n *= n)
+
+      console.log(mul(values, func))
+    </script>
+  </body>
+</html>
